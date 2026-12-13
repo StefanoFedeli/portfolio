@@ -55,6 +55,29 @@
             "name": "Tensorflow"
           }
         ]
+      },
+      {
+        "title": "PostFinance Ethereum Staking",
+        "startDate": "2024",
+        "description": "Tech Lead responsabile del progetto con Sygnum Bank. 2.5 Milioni di utenti possono oggi mettere a rendita le proprie cryptovalute.",
+        "images": [
+          "images/portfolio/mailo/mailo.png"
+        ],
+        "url": "https://mailo.global",
+        "technologies": [
+          {
+            "class": "devicon-tableau-original",
+            "name": "Tableau"
+          },
+          {
+            "class": "devicon-python-plain",
+            "name": "Python"
+          },
+          {
+            "class": "devicon-tensorflow-original",
+            "name": "Tensorflow"
+          }
+        ]
       }
     ],
     "experience": [
